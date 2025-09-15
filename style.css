@@ -1,0 +1,97 @@
+/* Fondo con gradiente e imagen */
+body {
+  background: linear-gradient(rgba(123, 31, 162, 0.9), rgba(156, 39, 176, 0.9)),
+              url("imag/PERSONA.jpeg") no-repeat center center/cover;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Logo */
+.logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Overlay central */
+.overlay {
+  height: 100%;
+  width: 100%;
+}
+
+/* Contador */
+.row h3 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.row p {
+  margin: 0;
+}
+
+/* Íconos redes sociales */
+.icon {
+  width: 35px;
+  height: 35px;
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+.social-left {
+  position: relative;
+  top: 20px;
+  left: 80%;
+}
+
+.social-left a {
+  margin-right: 10px;
+  display: inline-block;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+.counters-row {
+  max-width: 900px;
+}
+
+/* El círculo que encierra el número */
+.counter-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Borde claro semitransparente y fondo levemente difuminado */
+  border: 2px solid rgba(255,255,255,0.22);
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15) inset;
+}
+
+/* Valor (número) dentro del círculo */
+.counter-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Etiqueta (Days/Hours/...) */
+.counter p {
+  margin: 0;
+  font-size: 0.5rem;
+}
